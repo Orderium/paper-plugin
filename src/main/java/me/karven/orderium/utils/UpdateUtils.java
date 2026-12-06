@@ -3,7 +3,7 @@ package me.karven.orderium.utils;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import org.bukkit.Bukkit;
+import io.papermc.paper.ServerBuildInfo;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -18,7 +18,7 @@ import static me.karven.orderium.Orderium.plugin;
 public class UpdateUtils {
     private static final String API_URL = "https://api.modrinth.com/v2/project/";
     private static final String PROJECT_ID = "EH2l9h8i";
-    private static final String mcVer = Bukkit.getMinecraftVersion();
+    private static final String mcVer = ServerBuildInfo.buildInfo().minecraftVersionId();
 
     /// Check for updates
     /// Returns the newer version if available, otherwise returns null
