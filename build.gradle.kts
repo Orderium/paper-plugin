@@ -6,11 +6,11 @@ plugins {
     id("io.papermc.paperweight.userdev") version "2.0.0-beta.24"
 }
 
-val pluginVersion = "2.8.0"
+val pluginVersion = "2.8.1"
 val releaseType = "release"
 val mcVersions = listOf(
     "1.21.8", "1.21.9", "1.21.10", "1.21.11",
-    "26.1", "26.1.1", "26.1.2", "26.2", "26.3"
+    "26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4-rc-1"
 )
 
 project.version = pluginVersion
